@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+
+    <head>
+        <meta charset="utf-8">
+        <title>Blood Donation Website</title>
+        <meta content="width=device-width, initial-scale=1.0" name="viewport">
+        <meta content="" name="keywords">
+        <meta content="" name="description">
+
+        <!-- Google Web Fonts -->
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Saira:wght@500;600;700&display=swap" rel="stylesheet"> 
+
+        <!-- Icon Font Stylesheet -->
+        <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.10.0/css/all.min.css" rel="stylesheet">
+        <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.4.1/font/bootstrap-icons.css" rel="stylesheet">
+
+        <!-- Libraries Stylesheet -->
+        <link href="lib/animate/animate.min.css" rel="stylesheet">
+        <link href="lib/owlcarousel/assets/owl.carousel.min.css" rel="stylesheet">
+
+        <!-- Customized Bootstrap Stylesheet -->
+        <link href="css/bootstrap.min.css" rel="stylesheet">
+
+        <!-- Template Stylesheet -->
+        <link href="css/style.css" rel="stylesheet">
+        <style>
+            html, body {
+                margin: 0;
+                padding: 0;
+                height: 100%;
+            }
+
+            .fullscreen-image {
+                width: 100vw;
+                height: 100vh;
+                object-fit: cover; /* Keeps aspect ratio and fills the screen */
+                display: block;
+            }
+        </style>
+    </head>
+
+    <body>
+        <!-- Spinner Start -->
+        <div id="spinner" class="show position-fixed translate-middle w-100 vh-100 top-50 start-50 d-flex align-items-center justify-content-center">
+            <div class="spinner-grow text-primary" role="status"></div>
+        </div>
+        <!-- Spinner End -->
+
+        <!-- Navbar Start -->
+        <div class="container-fluid bg-white py-2">
+            <div class="container">
+                <nav class="navbar navbar-expand-lg navbar-light d-flex align-items-center justify-content-between">
+                    <!-- Left Side: Logo and Brand -->
+                    <a href="index.html" class="navbar-brand d-flex align-items-center gap-1 mb-0">
+                        <img src="blood6.jpg" alt="Logo" style="width: 50px; height: auto;">
+                        <h1 class="text-danger fw-bold mb-0 fs-4">Blood Donation Portal</h1>
+                    </a>
+
+                    <!-- Toggle Button (Mobile) -->
+                    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse">
+                        <span class="navbar-toggler-icon"></span>
+                    </button>
+
+                    <!-- Center: Navbar Links -->
+                    <div class="collapse navbar-collapse flex-grow-1 justify-content-center" id="navbarCollapse">
+                        <div class="navbar-nav align-items-center">
+                            <a href="index.html" class="nav-item nav-link text-danger">Home</a>
+                            <a href="about.jsp" class="nav-item nav-link text-danger">About</a>
+                            <a href="searchblood.jsp" class="nav-item nav-link text-danger">Recipient</a>
+                            <a href="admin.jsp" class="nav-item nav-link text-danger">Admin</a>
+                            <div class="nav-item dropdown">
+                                <a href="#" class="nav-link dropdown-toggle text-danger" data-bs-toggle="dropdown">Donar</a>
+                                <div class="dropdown-menu">
+                                    <a href="regdonar.jsp" class="dropdown-item text-danger">Register</a>
+                                    <a href="donorlogin.jsp" class="dropdown-item text-danger">Login</a>
+                                </div>
+                            </div>
+                            <a href="contact.jsp" class="nav-item nav-link text-danger">Contact</a>
+                        </div>
+                    </div>
+
+                    <!-- Right Side: Contact Info and Icons -->
+                    <div class="d-none d-xl-flex align-items-center gap-4">
+                        <!-- Social Icons -->
+                        <div class="d-flex gap-2">
+                            <a href="https://www.facebook.com/" class="bg-light btn btn-sm-square rounded-circle"><i class="fab fa-facebook-f text-primary"></i></a>
+                            <a href="https://www.instagram.com/" class="bg-light btn btn-sm-square rounded-circle"><i class="fab fa-instagram text-primary"></i></a>
+                            <a href="https://www.twitter.com/" class="btn-light nav-fill btn btn-square rounded-circle me-2"> <i class="fab fa-twitter text-primary"></i></a>
+                        </div>
+                    </div>
+                </nav>
+            </div>
+        </div>
+
+        <!-- Navbar End -->
+
+        <img src="blood2.png" alt="Fullscreen Image" class="fullscreen-image">
+
+        <!-- Contact Start -->
+
+        <div class="container-fluid py-5 mb-5">
+            <div class="container">
+                <div class="text-center mx-auto pb-5 wow fadeIn" data-wow-delay=".3s" style="max-width: 600px;">
+                    <h5 class="text-primary">For Any Queries</h5>
+                    <h1 class="mb-5">Contact</h1>
+                </div>
+                <div class="contact-detail position-relative p-5">
+                    <div class="row g-5 mb-5 justify-content-center">
+                        <div class="col-xl-4 col-lg-6 wow fadeIn" data-wow-delay=".3s">
+                            <div class="d-flex bg-light p-3 rounded">
+                                <div class="flex-shrink-0 btn-square bg-danger rounded-circle" style="width: 64px; height: 64px;">
+                                    <i class="fas fa-map-marker-alt text-white"></i>
+                                </div>
+                                <div class="ms-3">
+                                    <h4 class="text-primary">Address</h4>
+                                    <a href="https://goo.gl/maps/Zd4BCynmTb98ivUJ6" target="_blank" class="h5">Karnataka,India</a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-xl-4 col-lg-6 wow fadeIn" data-wow-delay=".5s">
+                            <div class="d-flex bg-light p-3 rounded">
+                                <div class="flex-shrink-0 btn-square bg-danger rounded-circle" style="width: 64px; height: 64px;">
+                                    <i class="fa fa-phone text-white"></i>
+                                </div>
+                                <div class="ms-3">
+                                    <h4 class="text-primary">Call Us</h4>
+                                    <a class="h5" href="tel:+91 1234567891" target="_blank">+91 1234567891</a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-xl-4 col-lg-6 wow fadeIn" data-wow-delay=".7s">
+                            <div class="d-flex bg-light p-3 rounded">
+                                <div class="flex-shrink-0 btn-square bg-danger rounded-circle" style="width: 64px; height: 64px;">
+                                    <i class="fa fa-envelope text-white"></i>
+                                </div>
+                                <div class="ms-3">
+                                    <h4 class="text-primary">Email Us</h4>
+                                    <a class="h5" href="mailto:info@example.com" target="_blank">info@blood.com</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+        <!-- Contact End -->
+
+
+        <!-- Footer Start -->
+        <div class="container-fluid footer bg-dark wow fadeIn" data-wow-delay=".3s">
+            <div class="container pt-5 pb-4">
+                <div class="row g-5">
+                    <div class="col-lg-5 col-md-6">
+                        <a href="index.html">
+                            <h1 class="text-white fw-bold d-block">Blood<span class="text-danger">Help</span> </h1>
+                        </a>
+                        <p class="mt-4 text-light">"Blood donation: the most precious gift you can give"</p>
+                        <div class="d-flex hightech-link">
+                            <a href="https://www.facebook.com/" class="btn-light nav-fill btn btn-square rounded-circle me-2"><i class="fab fa-facebook-f text-primary"></i></a>
+                            <a href="https://www.instagram.com/" class="btn-light nav-fill btn btn-square rounded-circle me-2"><i class="fab fa-instagram text-primary"></i></a>
+                            <a href="https://www.twitter.com/" class="btn-light nav-fill btn btn-square rounded-circle me-2"> <i class="fab fa-twitter text-primary"></i></a>
+                        </div>
+                    </div>
+                    <div class="col-lg-3 col-md-6">
+                        <a href="#" class="h3 text-danger">Help Link</a>
+                        <div class="mt-4 d-flex flex-column help-link">
+                            <a href="about.jsp" class="mb-2 text-white"><i class="fas fa-angle-right text-danger me-2"></i>About</a>
+                            <a href="admin.jsp" class="mb-2 text-white"><i class="fas fa-angle-right text-danger me-2"></i>Admin</a>
+                            <a href="regdonar.jsp" class="mb-2 text-white"><i class="fas fa-angle-right text-danger me-2"></i>Donar</a>
+                            <a href="contact.jsp" class="mb-2 text-white"><i class="fas fa-angle-right text-danger me-2"></i>Contact</a>
+                        </div>
+                    </div>
+                    <div class="col-lg-3 col-md-6">
+                        <a href="#" class="h3 text-danger">Contact Us</a>
+                        <div class="text-white mt-4 d-flex flex-column contact-link">
+                            <a href="" class="pb-3 text-light border-bottom border-primary"><i class="fas fa-map-marker-alt text-danger me-2"></i>A street,Karnataka,India</a>
+                            <a href="#" class="py-3 text-light border-bottom border-primary"><i class="fas fa-phone-alt text-danger me-2"></i> +91 1234567891</a>
+                            <a href="#" class="py-3 text-light border-bottom border-primary"><i class="fas fa-envelope text-danger me-2"></i> blood@example.con</a>
+                        </div>
+                    </div>
+                </div>
+                <hr class="text-light mt-5 mb-4">
+            </div>
+        </div>
+        <!-- Footer End -->
+
+
+        <!-- Back to Top -->
+        <a href="#" class="btn btn-danger btn-square rounded-circle back-to-top"><i class="fa fa-arrow-up text-white"></i></a>
+
+
+        <!-- JavaScript Libraries -->
+        <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.6.4/jquery.min.js"></script>
+        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.0/dist/js/bootstrap.bundle.min.js"></script>
+        <script src="lib/wow/wow.min.js"></script>
+        <script src="lib/easing/easing.min.js"></script>
+        <script src="lib/waypoints/waypoints.min.js"></script>
+        <script src="lib/owlcarousel/owl.carousel.min.js"></script>
+
+        <!-- Template Javascript -->
+        <script src="js/main.js"></script>
+    </body>
+
+</html>
